@@ -1,1 +1,0 @@
-# wearable-emergency-alert-band
